@@ -1,0 +1,31 @@
+[
+    {
+        "train_id": 101,
+        "train_name": "Rajdhani Express",
+        "source": "Ahmedabad",
+        "destination": "Mumbai",
+        "total_seats": 100,
+        "available_seats": 100,
+        "fare": 500
+    },
+
+    {
+        "train_id": 102,
+        "train_name": "Shatabdi Express",
+        "source": "Surat",
+        "destination": "Delhi",
+        "total_seats": 80,
+        "available_seats": 80,
+        "fare": 700
+    },
+
+    {
+        "train_id": 103,
+        "train_name": "Duronto Express",
+        "source": "Mumbai",
+        "destination": "Kolkata",
+        "total_seats": 120,
+        "available_seats": 120,
+        "fare": 900
+    }
+]
